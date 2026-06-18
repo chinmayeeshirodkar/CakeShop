@@ -1,0 +1,392 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary: #5e1f12;
+    --light: #fff8e1;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Links */
+a{
+    text-decoration: none;
+    color: var(--primary);
+}
+
+/* Header */
+header{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #fff;
+    border-bottom: 2px solid #f1f1f1;
+    z-index: 1000;
+}
+
+.navbar{
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left,
+.nav-menu,
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-left .nav-menu{
+    list-style: none;
+}
+
+.logo{
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.nav-menu li a{
+    padding: 8px 10px;
+    transition: 0.3s;
+}
+
+.nav-menu li a:hover{
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn,
+.submit{
+    background: var(--primary);
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 30px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover,
+.submit:hover{
+    background: transparent;
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+/* Common Container */
+.section-content{
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Hero Section */
+.hero-section{
+    min-height: 100vh;
+    background: var(--light);
+}
+
+.hero-section .section-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    min-height: 100vh;
+    padding-top: 100px;
+}
+
+.hero-details h1{
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.hero-details p{
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    max-width: 600px;
+}
+
+.order-now{
+    padding: 12px 24px;
+    border: 1px solid var(--primary);
+    background: transparent;
+    color: var(--primary);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.order-now:hover{
+    background: var(--primary);
+    color: #fff;
+}
+
+/* Section Titles */
+.section-title{
+    text-align: center;
+    color: var(--primary);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.section-title::after{
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: var(--primary);
+    margin: 10px auto;
+}
+
+/* About Section */
+.about-us{
+    padding: 100px 0;
+    background: #fff;
+}
+
+.about-us .section-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.about-image img{
+    width: 450px;
+    height: 450px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.about-details{
+    flex: 1;
+}
+
+.about-details p{
+    font-size: 1.1rem;
+    color: #444;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Menu Section */
+.menu-section{
+    background: var(--primary);
+    color: #fff;
+    padding: 80px 0;
+}
+
+.menu-section .section-title{
+    color: #fff;
+}
+
+.menu-section .section-title::after{
+    background: #fff;
+}
+
+.menu-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu-item{
+    width: 30%;
+    text-align: center;
+}
+
+.menu-item img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Gallery Section */
+.theme-section{
+    background: #fff;
+    padding: 80px 0;
+}
+
+.theme-section .menu-item{
+    overflow: hidden;
+    border-radius: 10px;
+    height: 300px;
+}
+
+.theme-section .menu-item img{
+    height: 100%;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.theme-section .menu-item img:hover{
+    transform: scale(1.08);
+}
+
+/* Contact Section */
+.contact-us{
+    background: #fdf1e1;
+    padding: 80px 0;
+}
+
+.contact-us .section-content{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.contact-form{
+    flex: 1;
+}
+
+.contact-form form{
+    width: 100%;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.contact-form textarea{
+    height: 120px;
+    resize: vertical;
+}
+
+.contact-details{
+    flex: 1;
+}
+
+.contact-details div{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+.footer{
+    background: var(--primary);
+    color: #fff;
+    padding: 20px;
+}
+
+.footer .section-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.footer-links a{
+    color: #fff;
+}
+
+/* Back To Top Button */
+#topBtn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+}
+
+/* Responsive */
+@media (max-width: 992px){
+
+    .hero-section .section-content,
+    .about-us .section-content,
+    .contact-us .section-content{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image img{
+        width: 320px;
+        height: 320px;
+    }
+
+    .menu-item{
+        width: 45%;
+    }
+
+    .about-details p{
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px){
+
+    .navbar{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-left,
+    .nav-menu,
+    .nav-right{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-details h1{
+        font-size: 2rem;
+    }
+
+    .menu-item{
+        width: 100%;
+    }
+
+    .footer .section-content{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .footer-links ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
